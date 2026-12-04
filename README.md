@@ -120,7 +120,7 @@ lcredit = -1
 
 Follow this guide:
 
-https://github.com/flaneurette/SSH-Ed25519-Key-Generation-Guide
+https://github.com/activelore/SSH-Ed25519-Key-Generation-Guide
 
 ---
 
@@ -751,21 +751,21 @@ sudo service auditd restart
 
 ## Additional hardening scripts and tools
 
-https://github.com/flaneurette/Auto-enable-UFW
+https://github.com/activelore/Auto-enable-UFW
 
-https://github.com/flaneurette/Comprehensive-Fail2ban-Configuration/
+https://github.com/activelore/Comprehensive-Fail2ban-Configuration/
 
-https://github.com/flaneurette/IP-Block
+https://github.com/activelore/IP-Block
 
-https://github.com/flaneurette/Automated-Server-Backup
+https://github.com/activelore/Automated-Server-Backup
 
-https://github.com/flaneurette/Tailscale-Monitor
+https://github.com/activelore/Tailscale-Monitor
 
-https://github.com/flaneurette/Apache-Honeypot
+https://github.com/activelore/Apache-Honeypot
 
-https://github.com/flaneurette/Linux-Rat-Scan
+https://github.com/activelore/Linux-Rat-Scan
 
-https://github.com/flaneurette/htaccess-firewall
+https://github.com/activelore/htaccess-firewall
 
 ## Additional Resources
 
